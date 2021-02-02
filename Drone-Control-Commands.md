@@ -1,5 +1,3 @@
-# Drone Control Commands
-
 The bot uses the command "!D control" to tell the bot to send the command to the tello(s) e.g "!D takeoff" will send the message takeoff to the drone to use any of the drone control commands you must have the CurrentBotFlyerRole
 
 The drone controls are the same as the Tello SDK as that's what both existing users and the drone understand so why change it.
