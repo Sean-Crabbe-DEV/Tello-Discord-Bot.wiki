@@ -1,6 +1,8 @@
+The bot uses the command "!D control" to tell the bot to send the command to the tello(s) e.g "!D takeoff" will send the message takeoff to the drone
+
+
 command = puts the drone into SDK Mode 
 takeoff = Auto Take-off 
-
 land = Auto Land 
 emergency = Stops all motors immediately 
 up x = Moves up by x 
